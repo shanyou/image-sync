@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T10:00:50Z",
+  "lastUpdated": "2026-11-29T10:02:10Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -58,11 +58,11 @@
     "goacme/lego:latest": {
       "source": "goacme/lego:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/goacme-lego:latest",
-      "syncedAt": "2026-11-28T09:58:59Z",
+      "syncedAt": "2026-11-29T10:02:10Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:ea530fdc1c7de21b4eebe91b033c0b0af29898b841d206d0f19ca565068469db"
+      "sourceDigest": "sha256:accb133902c2ae89f28a7e953458f0291a1a09e87538b071174be5d43411d50b"
     },
     "forgejo.ellis.link/continuwuation/continuwuity:latest": {
       "source": "forgejo.ellis.link/continuwuation/continuwuity:latest",
