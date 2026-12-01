@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T18:51:53Z",
+  "lastUpdated": "2026-12-01T18:52:43Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -67,11 +67,11 @@
     "forgejo.ellis.link/continuwuation/continuwuity:latest": {
       "source": "forgejo.ellis.link/continuwuation/continuwuity:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/forgejo-ellis-link-continuwuation-continuwuity:latest",
-      "syncedAt": "2026-11-15T11:18:44Z",
+      "syncedAt": "2026-12-01T18:52:43Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:5f21a556290df5b6eda30c7d695288f5c4b06f9529a64e2cae040297287496c3"
+      "sourceDigest": "sha256:cfd1e271a4d3877f2fdcda9a4a6e7a536e02ac9a7bcc1a336c10b005a756fd5d"
     },
     "vectorim/element-web:latest": {
       "source": "vectorim/element-web:latest",
