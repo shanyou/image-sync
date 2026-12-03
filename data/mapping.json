@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T00:06:35Z",
+  "lastUpdated": "2026-12-03T00:08:06Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -652,11 +652,11 @@
     "litellm/litellm:latest": {
       "source": "litellm/litellm:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/litellm-litellm:latest",
-      "syncedAt": "2026-11-29T10:07:11Z",
+      "syncedAt": "2026-12-03T00:08:06Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:83ead050a8e93842f3468a6cad3c43a0abb267915cdc84a0db8354cfd42dfd7c"
+      "sourceDigest": "sha256:2a7674629d3fe9307c7906a2d72488de6a875e27228fbe0332756753ec4d24b2"
     },
     "1dev/server:latest": {
       "source": "1dev/server:latest",
