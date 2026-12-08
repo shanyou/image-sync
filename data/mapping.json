@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T12:59:54Z",
+  "lastUpdated": "2026-12-08T13:00:28Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -121,11 +121,11 @@
     "docker:latest": {
       "source": "docker:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/docker:latest",
-      "syncedAt": "2026-11-29T10:00:50Z",
+      "syncedAt": "2026-12-08T13:00:28Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679"
+      "sourceDigest": "sha256:637dfe00c0d4978768f4037864ecf8cb35f7a7ca6125f588fda21846f324141f"
     },
     "jevolk/tuwunel:latest": {
       "source": "jevolk/tuwunel:latest",
