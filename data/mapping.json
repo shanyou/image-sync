@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T13:30:03Z",
+  "lastUpdated": "2026-12-08T13:40:57Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -85,11 +85,11 @@
     "postgres:18-alpine": {
       "source": "postgres:18-alpine",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/postgres:18-alpine",
-      "syncedAt": "2026-11-24T14:48:42Z",
+      "syncedAt": "2026-12-08T13:40:57Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71"
+      "sourceDigest": "sha256:4239b4eefbca93fc6c8acc998198c6fdccfdf74d1c05f4aebf882998bdc01411"
     },
     "redis:8-alpine": {
       "source": "redis:8-alpine",
