@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T17:11:46Z",
+  "lastUpdated": "2026-12-09T17:12:59Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -328,11 +328,11 @@
     "certbot/certbot:latest": {
       "source": "certbot/certbot:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/certbot-certbot:latest",
-      "syncedAt": "2026-11-11T09:02:09Z",
+      "syncedAt": "2026-12-09T17:12:59Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:c5698da859429ccee0fcc299a8000368198222d1f9e789ab6e388b491e8ce06d"
+      "sourceDigest": "sha256:4f127fb6dd85678252f90895a50ff724508d0623f159c8c846fb4203a012b430"
     },
     "container-registry.oracle.com/database/free:latest": {
       "source": "container-registry.oracle.com/database/free:latest",
