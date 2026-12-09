@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T16:56:41Z",
+  "lastUpdated": "2026-12-09T17:11:46Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -184,11 +184,11 @@
     "bitnami/postgres-exporter": {
       "source": "bitnami/postgres-exporter",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/bitnami-postgres-exporter:latest",
-      "syncedAt": "2026-12-06T10:01:19Z",
+      "syncedAt": "2026-12-09T17:11:46Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:c876318e38cd4f4539a2153013db6804d3cc8f4f6e2a7808ee889eaf02cef6cb"
+      "sourceDigest": "sha256:5c8a8d1d70291225b690aa2d0fd9278378a41a8f729edc1466608a79a185bbd5"
     },
     "harness/harness:latest": {
       "source": "harness/harness:latest",
