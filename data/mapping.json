@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T16:50:02Z",
+  "lastUpdated": "2026-12-10T16:52:24Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -13,11 +13,11 @@
     "nginx:latest": {
       "source": "nginx:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/nginx:latest",
-      "syncedAt": "2026-11-24T14:41:50Z",
+      "syncedAt": "2026-12-10T16:52:24Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3"
+      "sourceDigest": "sha256:de707b1306d43065f013aa76e07e2730dc380dd813e45cfd4d36a3cd54fc195d"
     },
     "mysql:latest": {
       "source": "mysql:latest",
