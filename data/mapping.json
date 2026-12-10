@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T16:32:40Z",
+  "lastUpdated": "2026-12-10T16:37:01Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -868,11 +868,11 @@
     "codeberg.org/forgejo/forgejo:15": {
       "source": "codeberg.org/forgejo/forgejo:15",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/codeberg-org-forgejo-forgejo:15",
-      "syncedAt": "2026-11-19T12:13:07Z",
+      "syncedAt": "2026-12-10T16:37:01Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:9a95f97ccfdf374472c96d958f6e3788d54076e0349fdce7af56ba8541d066b2"
+      "sourceDigest": "sha256:a05953aea0bb35ddd226309964ce06adf8d2eaba0efe31f3583a0c1eed483a48"
     },
     "apache/apisix:latest": {
       "source": "apache/apisix:latest",
