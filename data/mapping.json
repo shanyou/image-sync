@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T16:31:51Z",
+  "lastUpdated": "2026-12-10T16:32:40Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -166,11 +166,11 @@
     "bitnami/postgresql": {
       "source": "bitnami/postgresql",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/bitnami-postgresql:latest",
-      "syncedAt": "2026-12-06T10:02:03Z",
+      "syncedAt": "2026-12-10T16:32:40Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:48d22550efe0811ebb3148d60d42faa2735a6d8db5caa2949620d71d9abc6e90"
+      "sourceDigest": "sha256:0d2c08b19e3897190f19a8da20e6546157c08618d17fede12acd89d56485c4de"
     },
     "bitnami/os-shell": {
       "source": "bitnami/os-shell",
