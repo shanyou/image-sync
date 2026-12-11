@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T18:25:37Z",
+  "lastUpdated": "2026-12-11T18:26:19Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -94,11 +94,11 @@
     "redis:8-alpine": {
       "source": "redis:8-alpine",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/redis:8-alpine",
-      "syncedAt": "2026-12-09T17:24:55Z",
+      "syncedAt": "2026-12-11T18:26:19Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:2bde1a2433be5f310d1be735ac9024348caee9e03de84e20f17bc324d8c04177"
+      "sourceDigest": "sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2"
     },
     "weishaw/sub2api:latest": {
       "source": "weishaw/sub2api:latest",
