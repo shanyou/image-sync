@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T16:53:35Z",
+  "lastUpdated": "2026-12-11T18:14:49Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -247,11 +247,11 @@
     "docker:dind": {
       "source": "docker:dind",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/docker:dind",
-      "syncedAt": "2026-12-08T12:59:54Z",
+      "syncedAt": "2026-12-11T18:14:49Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:637dfe00c0d4978768f4037864ecf8cb35f7a7ca6125f588fda21846f324141f"
+      "sourceDigest": "sha256:4dda1d83098d4c558ba4699e172b396c85b8c1f93e2f7bd8ad58ab266d902b34"
     },
     "kindest/node:v1.35.0": {
       "source": "kindest/node:v1.35.0",
