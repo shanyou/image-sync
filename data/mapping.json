@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T18:15:20Z",
+  "lastUpdated": "2026-12-11T18:16:21Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -859,11 +859,11 @@
     "easysoft/zentao:latest": {
       "source": "easysoft/zentao:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/easysoft-zentao:latest",
-      "syncedAt": "2026-11-04T08:51:29Z",
+      "syncedAt": "2026-12-11T18:16:21Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:b0ddfeb5cd94b04a82d5052d847767f3186843ccd88aab2cfe1d093e32ecea20"
+      "sourceDigest": "sha256:3f62f5c134d50e112457c82b13cbf3af742bf0d0b8f57b487bf9bd972c6ee914"
     },
     "codeberg.org/forgejo/forgejo:15": {
       "source": "codeberg.org/forgejo/forgejo:15",
