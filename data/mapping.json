@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T21:33:00Z",
+  "lastUpdated": "2026-12-15T21:34:13Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -22,11 +22,11 @@
     "mysql:latest": {
       "source": "mysql:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/mysql:latest",
-      "syncedAt": "2026-12-08T13:25:09Z",
+      "syncedAt": "2026-12-15T21:34:13Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:93c94e990e630c23f5ad4858b2c0484db7679c931b5cde924783c0cdc312223e"
+      "sourceDigest": "sha256:b2d806b60b499a55279a781a292f057263190c4a769e81cd18af013b31ebee92"
     },
     "busybox:latest": {
       "source": "busybox:latest",
