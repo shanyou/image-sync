@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T17:12:13Z",
+  "lastUpdated": "2026-12-15T21:22:11Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -31,11 +31,11 @@
     "busybox:latest": {
       "source": "busybox:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/busybox:latest",
-      "syncedAt": "2026-10-29T08:18:28Z",
+      "syncedAt": "2026-12-15T21:22:11Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4"
+      "sourceDigest": "sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5"
     },
     "codeberg.org/forgejo/forgejo:14": {
       "source": "codeberg.org/forgejo/forgejo:14",
