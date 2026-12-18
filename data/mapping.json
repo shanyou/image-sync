@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T08:35:25Z",
+  "lastUpdated": "2026-12-18T07:52:29Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -283,11 +283,11 @@
     "alpine/socat": {
       "source": "alpine/socat",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/alpine-socat:latest",
-      "syncedAt": "2026-12-12T16:39:54Z",
+      "syncedAt": "2026-12-18T07:52:29Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:2443f596b9f49110a2c7de7d55cf64f5398caa1943b9552ff11469afab3137ed"
+      "sourceDigest": "sha256:74a779f66fde2edfc94d0a310bf6d5605ebe24e2ef49997a8a78b69494be764d"
     },
     "ghcr.io/kubelauncher/redis:8.6.1": {
       "source": "ghcr.io/kubelauncher/redis:8.6.1",
