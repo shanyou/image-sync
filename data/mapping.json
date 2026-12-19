@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T09:45:18Z",
+  "lastUpdated": "2026-12-19T07:37:25Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -112,11 +112,11 @@
     "adrianmusante/pocketbase": {
       "source": "adrianmusante/pocketbase",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/adrianmusante-pocketbase:latest",
-      "syncedAt": "2026-12-09T16:56:41Z",
+      "syncedAt": "2026-12-19T07:37:25Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:b4818fb58f5caaacf1c6a09452921dc274458e8000d1fb2e0837041b5da06f84"
+      "sourceDigest": "sha256:23e21f1069b1334970571253d7fdc55c0abdc540e33879ac71190ac746a9ef71"
     },
     "docker:latest": {
       "source": "docker:latest",
