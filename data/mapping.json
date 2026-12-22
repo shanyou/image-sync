@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T11:15:44Z",
+  "lastUpdated": "2026-12-22T08:43:23Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -661,11 +661,11 @@
     "1dev/server:latest": {
       "source": "1dev/server:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/1dev-server:latest",
-      "syncedAt": "2026-12-17T08:10:01Z",
+      "syncedAt": "2026-12-22T08:43:23Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:ae99b1e70b571598e9a3778a0ff1abda7411518585b3062d8d689e35ba927262"
+      "sourceDigest": "sha256:4194fee088baa866ef3e9f77fc35646399b37f6fde5c660e3293464010ed976f"
     },
     "bkci/bkci-backend:v4.1.0": {
       "source": "bkci/bkci-backend:v4.1.0",
