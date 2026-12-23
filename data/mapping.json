@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T08:47:10Z",
+  "lastUpdated": "2026-12-23T10:47:16Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -211,11 +211,11 @@
     "kasmweb/ubuntu-noble-desktop:1.18.0-rolling-daily": {
       "source": "kasmweb/ubuntu-noble-desktop:1.18.0-rolling-daily",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/kasmweb-ubuntu-noble-desktop:1.18.0-rolling-daily",
-      "syncedAt": "2026-12-22T08:57:31Z",
-      "status": "success",
-      "is_public": "true",
-      "error_msg": "",
-      "sourceDigest": "sha256:3bcb77b59c3c5be6f67ff4374b16941deb4c5716e90f4ca41565387408dae86a"
+      "syncedAt": "2026-12-23T10:47:16Z",
+      "status": "failed",
+      "is_public": "false",
+      "error_msg": "skopeo copy 超时（3600s 无完成），已中止",
+      "sourceDigest": ""
     },
     "kasmweb/ubuntu-noble-desktop:1.18.0": {
       "source": "kasmweb/ubuntu-noble-desktop:1.18.0",
