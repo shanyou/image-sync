@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T08:36:45Z",
+  "lastUpdated": "2026-12-23T08:47:10Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -157,11 +157,11 @@
     "headscale/headscale:latest": {
       "source": "headscale/headscale:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/headscale-headscale:latest",
-      "syncedAt": "2026-11-27T12:20:16Z",
+      "syncedAt": "2026-12-23T08:47:10Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:f549a444481d7ab0ad8b506a7ee43cadb00001a20fbaec34b56f8ccb136735e0"
+      "sourceDigest": "sha256:283bc78297214ae91da36c90ac0ee71c81a98afc2d47e0f4bd1eecde049ae1c8"
     },
     "bitnami/postgresql": {
       "source": "bitnami/postgresql",
