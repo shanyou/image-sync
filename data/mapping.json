@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T08:19:22Z",
+  "lastUpdated": "2026-12-26T08:20:25Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -139,11 +139,11 @@
     "eceasy/cli-proxy-api:latest": {
       "source": "eceasy/cli-proxy-api:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/eceasy-cli-proxy-api:latest",
-      "syncedAt": "2026-12-24T08:30:00Z",
+      "syncedAt": "2026-12-26T08:20:25Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:d071d69cdb0d59431d70557c028dafd67880b8749c033f3a95d999af8108975f"
+      "sourceDigest": "sha256:0d70c7f81244a8a90e9a3925325f9cf26a3b420b76cecf3a65a9d52e80405057"
     },
     "jenkinsci/blueocean:latest": {
       "source": "jenkinsci/blueocean:latest",
