@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T11:32:09Z",
+  "lastUpdated": "2026-12-31T11:37:37Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -886,11 +886,11 @@
     "nacos/nacos-server:latest": {
       "source": "nacos/nacos-server:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/nacos-nacos-server:latest",
-      "syncedAt": "2026-11-28T10:05:56Z",
+      "syncedAt": "2026-12-31T11:37:37Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:f37c5f42e99156229e765d9881c12f41af6d6bbf0a61b1ff69357658879c1cd8"
+      "sourceDigest": "sha256:fc336a652cb3260fcca0d66c4d1a9af90d7f78e7e40d9f9d6ef5b1b4af583614"
     },
     "apache/rocketmq": {
       "source": "apache/rocketmq",
