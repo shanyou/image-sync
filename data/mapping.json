@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T11:04:10Z",
+  "lastUpdated": "2027-01-01T11:10:09Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -319,11 +319,11 @@
     "calciumion/new-api:latest": {
       "source": "calciumion/new-api:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/calciumion-new-api:latest",
-      "syncedAt": "2026-12-18T07:53:30Z",
+      "syncedAt": "2027-01-01T11:10:09Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:23e75ce025da34f2cbb9e5f232fb5ee8db511e01d9ccc600771cf9e2e53cec3f"
+      "sourceDigest": "sha256:bfe5e40a3e03e2289857f2976ae91501c2af3f8710ae6e88bdc143d1f51241f4"
     },
     "certbot/certbot:latest": {
       "source": "certbot/certbot:latest",
