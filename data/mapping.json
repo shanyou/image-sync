@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T09:21:15Z",
+  "lastUpdated": "2027-01-02T09:22:12Z",
   "mappings": {
     "jenkins/inbound-agent:3355.v388858a_47b_33-9": {
       "source": "jenkins/inbound-agent:3355.v388858a_47b_33-9",
@@ -103,11 +103,11 @@
     "weishaw/sub2api:latest": {
       "source": "weishaw/sub2api:latest",
       "target": "swr.cn-north-1.myhuaweicloud.com/shanyou/weishaw-sub2api:latest",
-      "syncedAt": "2026-12-31T11:41:45Z",
+      "syncedAt": "2027-01-02T09:22:12Z",
       "status": "success",
       "is_public": "true",
       "error_msg": "",
-      "sourceDigest": "sha256:004327a2fd1c2ddb63a3ac06ad5ecf19adadb2bd9e30fc2c6b0bdbe34ccda960"
+      "sourceDigest": "sha256:b585800154d3d25780dd5106998f20d67ccbb18b1b95efa812dc42539b2a16e1"
     },
     "adrianmusante/pocketbase": {
       "source": "adrianmusante/pocketbase",
